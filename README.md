@@ -33,4 +33,4 @@ A centralized civic issue reporting and tracking web application built with **Ne
 
 ### 3. [`vigil-extension/`](./vigil-extension) & [`VigilAI/`](./VigilAI) — Vigil AI Browser Extension & Engine
 - **`vigil-extension`:** Chrome/Edge **Manifest V3** extension that injects an in-page floating `"Fact Check"` button (`#vigil-fact-check-btn`) across YouTube, Instagram, X/Twitter, and news articles, communicating via a background service worker (`service-worker.js`) with the local FastAPI backend (`http://localhost:8000/analyze`) to render an in-page trust score and verification modal.
-- **`VigilAI`:** Clean hackathon deployment package of the [Vigil-AI-Engine](https://github.com/sairishigangarapu/Vigil-AI-Engine) multimodal misinformation detector.
+- **`VigilAI`:** Full-stack hackathon deployment of the multimodal misinformation detection engine ([`./VigilAI`](./VigilAI)) combining FastAPI, `yt-dlp`, OpenCV, SerpAPI live web/news verification, Google Gemini, and a React + Tailwind CSS interface.
